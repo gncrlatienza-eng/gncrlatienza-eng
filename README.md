@@ -4,12 +4,25 @@
 
 ## Projects
 
-<p>
-<a href="https://github.com/gncrlatienza-eng/bantAI"><img src="assets/bantai.svg" width="49%" alt="BantAI"></a>
-<a href="https://github.com/gncrlatienza-eng/truepositive"><img src="assets/truepositive.svg" width="49%" alt="TruePositive"></a>
-<a href="https://github.com/gncrlatienza-eng/cite-tms-frontend"><img src="assets/cite-tms.svg" width="49%" alt="CITE-TMS"></a>
-<a href="https://github.com/gncrlatienza-eng/sort-junk"><img src="assets/sortjunk.svg" width="49%" alt="SortJunk"></a>
-</p>
+### <img src="assets/logo-bantai.svg" width="24" align="top" alt="">&nbsp; BantAI
+
+An Android SMS app that spots scam texts before you open them. Our team's model scored 96.85% on held-out messages.<br>
+<sub>I led the Android app · team of four · Kotlin, Jetpack Compose, ONNX Runtime</sub> · [Code](https://github.com/gncrlatienza-eng/bantAI)
+
+### <img src="assets/logo-truepositive.svg" width="24" align="top" alt="">&nbsp; TruePositive
+
+Security monitoring that explains every alert in plain language. 240+ tests run on every push.<br>
+<sub>Solo project · Python, FastAPI, React, PostgreSQL</sub> · [Code](https://github.com/gncrlatienza-eng/truepositive) · [Live demo](https://truepositive-alpha.vercel.app/demo)
+
+### <img src="assets/logo-cite-tms.svg" width="24" align="top" alt="">&nbsp; CITE-TMS
+
+Our college's thesis library, searchable by meaning as well as keywords.<br>
+<sub>Sign-in, admin and search · team of three · React, FastAPI, Supabase</sub> · [Code](https://github.com/gncrlatienza-eng/cite-tms-frontend) · [Live site](https://cite-tms-frontend.vercel.app)
+
+### <img src="assets/logo-sortjunk.svg" width="24" align="top" alt="">&nbsp; SortJunk
+
+Tidies messy Windows folders. You preview every move and can undo it.<br>
+<sub>Solo project · Python, Tkinter</sub> · [Code](https://github.com/gncrlatienza-eng/sort-junk) · [Download](https://github.com/gncrlatienza-eng/sort-junk/releases/latest)
 
 Also built: **Whack.io** (2026), a two-player Arduino arcade game with JPCS.
 

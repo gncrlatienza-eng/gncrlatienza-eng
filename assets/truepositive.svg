@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="260" viewBox="0 0 590 260" role="img" aria-label="TruePositive: 240+ automated tests in CI">
-<defs><radialGradient id="w" cx="15%" cy="0%" r="90%"><stop offset="0" stop-color="#2f5fe0" stop-opacity=".38"/><stop offset="1" stop-color="#0b0b0d" stop-opacity="0"/></radialGradient></defs>
-<rect x="1" y="1" width="588" height="258" rx="24" fill="#121218" stroke="#2c3358" stroke-width="2"/><rect x="1" y="1" width="588" height="258" rx="24" fill="url(#w)"/>
-<image x="34" y="34" width="84" height="84" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDEwMjQiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiPgogIDxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xMTYgNTdINjYxVjE5MUgzOTRWOTY5SDIyN1YxOTFIMTEzWiIvPgogIDxwYXRoIGZpbGw9IiMwODhkYjAiIGQ9Ik03MDggNTRIODI2Qzg3MiA1NCA5MDkgOTEgOTA5IDEzN1Y2MDhDOTA5IDY1NCA4NzIgNjkwIDgyNiA2OTBINDQ3VjU1Nkg3NzVWMTg4SDcwOFoiLz4KPC9zdmc+Cg=="/>
-<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" fill="#fff">
-<text x="140" y="72" font-size="34" font-weight="700">TruePositive</text><text x="140" y="106" font-size="21" fill="#a9abb8">Solo · full stack</text>
-<text x="34" y="190" font-size="54" font-weight="700" fill="#7cc4ff">240+</text><text x="34" y="228" font-size="22" fill="#c7cbe0">automated tests in CI</text>
-</g></svg>
