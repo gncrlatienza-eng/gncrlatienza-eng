@@ -14,8 +14,6 @@ I led the Android app · team of four · Kotlin, Jetpack Compose, ONNX Runtime �
 Security monitoring that explains every alert in plain language. 240+ tests run on every push.<br>
 Solo project · Python, FastAPI, React, PostgreSQL · [Code](https://github.com/gncrlatienza-eng/truepositive) · [Live demo](https://truepositive-alpha.vercel.app/demo)
 
-<a href="https://truepositive-alpha.vercel.app/demo"><img src="assets/truepositive-alert.gif" width="100%" alt="Opening an alert in the TruePositive demo and reading its plain-language explanation"></a>
-
 ### <img src="assets/logo-cite-tms.svg" width="24" align="top" alt="">&nbsp; CITE-TMS
 
 Our college's thesis library, searchable by meaning as well as keywords.<br>
